@@ -9,7 +9,7 @@ add_executable(crc32_crack main.cpp
         IO.cpp
         IO.hpp)
 
-if (MSVC)  # что это
+if (MSVC)  
     target_compile_options(crc32_crack PUBLIC /W4)
 else ()
     target_compile_options(crc32_crack PUBLIC -Wall -Wextra -Wpedantic -Wconversion -Wsign-conversion)
